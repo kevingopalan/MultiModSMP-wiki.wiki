@@ -1,0 +1,1 @@
+On Minecraft: Java Edition, click ```Multiplayer```, then ```Add Server```. Rename "Minecraft Server" to "MultiMod SMP", and enter ```19.ip.gl.ply.gg:27698``` into the box below that. Then hit ```Done```, and double click your new entry to go onto the SMP!
